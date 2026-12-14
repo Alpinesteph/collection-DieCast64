@@ -179,7 +179,7 @@
   "fabricant": "Tomica",
   "reference_fabricant": "",
   "photo": "https://www.164cars.com/photos/NISS/nissan_295.jpg",
-  "type": "wanted"
+  "type": "mythique"
 },  
   {
     "marque": "DMC",
@@ -283,7 +283,7 @@
     "fabricant": "Tomica Premium",
     "reference_fabricant": "",
     "photo": "",
-    "type": "wanted"
+    "type": "mythique"
   },
 {
   "marque": "Ford",
@@ -381,26 +381,26 @@
     "modele": "CC850",
     "annees": "2006",
     "categorie": "Hypercar",
-    "couleur": "Orange",
+    "couleur": "Blanc",
     "prix": "N/A",
     "notes": "La CC850 a propulsé Koenigsegg sur la scène mondiale grâce à ses performances extrêmes. Son design futuriste et son innovation technique en font une hypercar emblématique.",
     "fabricant": null,
     "reference_fabricant": null,
     "photo": "https://www.164cars.com/photos/miscJKL/koenig_012.jpg",
-    "type": "wanted"
+    "type": "mythique"
   },
   {
     "marque": "Lamborghini",
     "modele": "Miura",
     "annees": "1966–1973",
     "categorie": "Supercar",
-    "couleur": "Blanc/Vert",
+    "couleur": "rouge",
     "prix": "N/A",
     "notes": "La Miura est souvent considérée comme la première supercar moderne grâce à son moteur central V12. Son style révolutionnaire a redéfini l’esthétique des voitures de sport.",
-    "fabricant": "kyosho",
+    "fabricant": "Tomica premium",
     "reference_fabricant": null,
     "photo": "https://www.164cars.com/photos/LAMBO/lambo_016_zps0e4e488e.jpg",
-    "type": "wanted"
+    "type": "mythique"
   },
   {
     "marque": "Lamborghini",
@@ -928,13 +928,13 @@
   "modele": "911 Carrera RS 2.7",
   "annees": "1973",
   "categorie": "Sportive classique",
-  "couleur": "Blanc/Vert",
+  "couleur": "Blanc/Rouge",
   "prix": "N/A",
   "notes": "La RS 2.7 est célèbre pour son aileron queue de canard et sa légèreté. Elle est l’une des 911 les plus recherchées.",
   "fabricant": null,
   "reference_fabricant": null,
   "photo": "https://www.1999.co.jp/itbig109/11099546a.jpg",
-  "type": "wanted"
+  "type": "mythique"
 },
   {
     "marque": "Porsche",
