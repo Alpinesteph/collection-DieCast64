@@ -445,8 +445,7 @@
   "marque": "Lincoln",
   "modele": "Capri",
   "annees": "1954",
-  "categorie": "Mythique",
-  "type": "mythique",
+  "categorie": "Mythique US",
   "couleur": "Parklane Green / Bloomfield Green",
   "prix": "",
   "notes": "La Lincoln Capri 1954 est considérée comme mythique parce qu’elle incarne l’âge d’or du style américain, avec ses lignes élégantes, son chrome abondant et sa peinture bicolore emblématique.",
@@ -508,7 +507,7 @@
     "type": "wanted"
   },
  {
-     "marque": "Maserati",
+  "marque": "Maserati",
   "modele": "MC12 ",
   "annees": "2008",
   "categorie": "GT / Compétition",
@@ -1779,7 +1778,7 @@
   "fabricant": "MINI GT",
   "reference_fabricant": "MGT00742",
   "photo": "https://horizondiecast.com/cdn/shop/files/MGT00742_1800x1800.jpg?",
-  "type": "route"
+  "type": "tuning"
 },
   {
     "marque": "Singer",
