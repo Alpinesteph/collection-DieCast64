@@ -35,7 +35,7 @@
     "notes": "Symbole de l’élégance britannique, la DB5 est devenue mythique grâce à son association avec James Bond. Elle représente l’archétype du grand tourisme des sixties, entre luxe et performance.",
     "fabricant": "Mini GT",
     "reference_fabricant": "MGT00901",
-    "photo": "https://minigt.tsm-models.com/upload/picfile_list/6c20075d0621e23260e44da050129df020240810082851687.JPG",
+    "photo": "https://www.einszu64.de/cdn/shop/files/MGT00901-1-Photoroom.jpg",
     "type": "mythique"
   },
   {
@@ -282,7 +282,7 @@
     "notes": "",
     "fabricant": "Tomica Premium",
     "reference_fabricant": "",
-    "photo": "",
+    "photo": "https://skinnyalley.in/cdn/shop/files/b1ea507b-30e7-4b17-984b-d65351915a61.png",
     "type": "mythique"
   },
 {
@@ -295,7 +295,7 @@
   "notes": "Icône absolue du muscle car, la Mustang 1967 représente la liberté et la culture automobile américaine. Son design agressif et sa présence à l’écran l’ont rendue mythique.",
   "fabricant": "Pop Race",
   "reference_fabricant": "",
-  "photo": "https://www.modellautocenter.de/media/image/product/27126/lg/ford-shelby-mustang-gt500-1967-grau-metallic-modellauto-164-pop-race.jpg",
+  "photo": "https://1isto64.com/_next/image?url=https%3A%2F%2Fapi.1isto64.com%2Fstatic%2F1790979009207-poprace-164-1967-shelby-mustang-gt500-greyblackpoprace-164-1967-shelby-mustang-gt500-greyblack-4144549.jpg",
   "type": "mythique"
 },
   {
@@ -465,7 +465,7 @@
     "notes": "La Lexus LFA est une supercar japonaise ultra exclusive, produite à seulement 500 exemplaires. Son V10 atmosphérique au son unique et sa construction en carbone en font une icône moderne.",
     "fabricant": "Hot Wheels",
     "reference_fabricant": "JBK57",
-    "photo": "https://www.hobbydigi.com/media/catalog/product/cache/image/700x700/e9c3970ab036de70892d86c6d221abfe/_/j/_jp_ver._hot_wheels_premium_1_64_diecast_car_-_car_cuture_timeless_icons_-_lexus_lfa_260106084115.jpeg",
+    "photo": "https://images.bigbadtoystore.com/images/product/177233/908d7fd2-4484-4ce0-a4cc-24e3ad6d7a07/original.jpg",
     "type": "mythique"
   },
   {
@@ -931,9 +931,9 @@
   "couleur": "Blanc/Rouge",
   "prix": "N/A",
   "notes": "La RS 2.7 est célèbre pour son aileron queue de canard et sa légèreté. Elle est l’une des 911 les plus recherchées.",
-  "fabricant": null,
+  "fabricant": "Schuco",
   "reference_fabricant": null,
-  "photo": "https://www.1999.co.jp/itbig109/11099546a.jpg",
+  "photo": "https://www.tarmacworks.com/cdn/shop/files/T64S-023-WR_M01_af41e999-4c51-4f2a-8a6f-5c62440a1c23.jpg?v=1778570968",
   "type": "mythique"
 },
   {
@@ -975,6 +975,19 @@
     "photo": "https://minigt.tsm-models.com/upload/picfile_list/48beb701a72572b7ff4fc9f856d22e0320250510055916836.JPG",
     "type": "mythique"
   },
+ {
+    "marque": "Porsche",
+    "modele": "911 GT3 RS",
+    "annees": "2018–présent",
+    "categorie": "Supercar / Piste",
+    "couleur": "Rouge ",
+    "prix": "N/A",
+    "notes": " 911 GT3 RS Weissach Package.",
+    "fabricant": "Mini GT",
+    "reference_fabricant": "MGT01060",
+    "photo": "https://minigt.tsm-models.com/upload/picfile_list/c63f9c0f76fdd842bf68ab3e9f1b6c5c20250605070424187.JPG",
+    "type": "mythique"
+  },
     {
   "marque": "Ram",
   "modele": "ProMaster 2500 Cargo High Roof",
@@ -985,7 +998,7 @@
   "notes": "Le Fiat Ducato US est l’un des utilitaires les plus utilisés en Amérique du Nord pour les livraisons urbaines.",
   "fabricant": "GreenLight",
   "reference_fabricant": "64022",
-  "photo": "https://modellautos-dresden.de/media/image/4c/51/cc/53020-F-RAM-Promaster-weiss.jpg",
+  "photo": "https://cdn11.bigcommerce.com/s-rejby4tfjq/images/stencil/1000x667/products/7349/86997/53020-48-GL-Route-Runners-S2-7__92119.1757353681.jpg",
   "type": "mythique"
 },
   {
@@ -1297,7 +1310,7 @@
   "notes": "Livrée Gulf de la 917K du Mans 1970 #20 avec Hans Herrmann, Richard Attwood, Helmut Marko.",
   "fabricant": "Hot Wheels",
   "reference_fabricant": "Car Culture Vintage Racing (2026)",
-  "photo": "https://www.kroger.com/product/images/large/left/0019473501760",
+  "photo": "https://www.1-64specialist.com/cdn/shop/files/MattelHotWheelsTeamTransportPORSCHE917LH_FLEETFLYERfoto6.jpg",
   "type": "course"
 },
   {
@@ -1457,6 +1470,19 @@
   "type": "course"
 },
   {
+  "marque": "Lancia",
+  "modele": "037 Rally #1",
+  "annees": "1983",
+  "categorie": "Rallye Groupe B",
+  "couleur": "Blanc / Martini Racing",
+  "prix": "39€",
+  "notes": "Vainqueur du Rallye Monte-Carlo 1983. Pilote : Walter Röhrl. Copilote : Christian Geistdörfer. Livrée Martini Racing. Édition avec Trading Cards. Voiture mythique du Groupe B.",
+  "fabricant": "",
+  "reference_fabricant": "",
+  "photo": "",
+  "type": "course"
+},
+  {
     "marque": "Peugeot",
     "modele": "205 T16 #1",
     "annees": "1984–1986",
@@ -1544,7 +1570,7 @@
   "prix": "??",
   "fabricant": "Hot Wheels",
   "reference_fabricant": "HWC RLC 2020",
-  "photo": "https://i0.wp.com/lamleygroup.com/wp-content/uploads/2024/09/2024-09-23-15.38.43.jpg?resize=2000%2C1200&ssl=1",
+  "photo": "https://static.wikia.nocookie.net/hotwheels/images/f/f8/Lotus49.jpg",
   "notes": "Voiture mythique de Jim Clark et Graham Hill, première F1 avec moteur porteur."
 },
 {
@@ -1743,6 +1769,19 @@
   "type": "tuning"
 },
   {
+  "marque": "LBWK",
+  "modele": "Nissan Skyline 35GT-RR Ver.1 LBWK KUMA",
+  "annees": "2024",
+  "categorie": "Tuning / JDM",
+  "couleur": "Blanc / Rose / Bleu",
+  "prix": "20",
+  "notes": "MINI GT #742. Nissan GT-R préparée par Liberty Walk (LBWK). Kit carrosserie LB-Silhouette WORKS GT, ailes élargies, aileron arrière imposant et livrée KUMA. Échelle 1:64.",
+  "fabricant": "MINI GT",
+  "reference_fabricant": "MGT00742",
+  "photo": "https://horizondiecast.com/cdn/shop/files/MGT00742_1800x1800.jpg?",
+  "type": "route"
+},
+  {
     "marque": "Singer",
     "modele": "964 DLS",
     "annees": "2021",
@@ -1778,7 +1817,7 @@
   "notes": "Livrée 'Rexy' de AO Racing, très populaire en IMSA. Look dinosaure unique, devenue iconique.",
   "fabricant": "Tarmac Works",
   "reference_fabricant": "TW-AO-911-RXY",
-  "photo": "https://www.diecastturkey.com/mini-gt-164-porsche-911-gt3-r-ao-racing-2024-imsa-road-america-mgt01052-164-mini-gt-11117-38-B.jpg",
+  "photo": "https://a.scdn.gr/images/sku_main_images/059856/59856238/xlarge_20250417100029_tsm430814_1_43_porsche_911_992_gt3_r_80_pink_rexy_ao_racing_michelin_gt_challenge_2023.jpeg",
   "type": "tuning"
 },
   {
@@ -1791,7 +1830,7 @@
   "notes": "MSA Petit Le Mans",
   "fabricant": "Tarmac Works",
   "reference_fabricant": "MGT01143",
-  "photo": "https://www.diecastturkey.com/on-satis-mini-gt-164-porsche-911-gt3-r-ao-racing-2025-imsa-petit-le-mans-mgt01143-164-mini-gt-11561-39-O.jpg",
+  "photo": "https://krwmodels.uk/cdn/shop/files/mgt01143-bl-1000x1000.jpg?v=1767790287",
   "type": "tuning"
 },
   {
@@ -1800,7 +1839,7 @@
     "annees": "2022",
     "categorie": "Transport / LB-TRUCKS",
     "couleur": "Bleu ciel LBWK",
-    "prix": "N/A",
+    "prix": "70€",
     "notes": "Camion porte-voiture officiel LB-Works, parfait pour exposer des modèles Liberty Walk. Très apprécié des collectionneurs pour son niveau de détail et sa présence en vitrine.",
     "fabricant": "Tarmac Works",
     "reference_fabricant": "T64T-TL001-LBS",
@@ -1845,6 +1884,19 @@
   "reference_fabricant": "PR640229",
   "photo": "https://a.allegroimg.com/s512/1184c5/baa1ff254e9ba34234dceec13ee0/1-64-POP-RACE-TOYOTA-SUPRA-gt300-Top-Secret-gold-METALOWY-OTWIERANY",
   "type": "tuning"
+},
+  {
+  "marque": "Porsche",
+  "modele": "911 Turbo (930) Jägermeister #24",
+  "annees": "1975",
+  "categorie": "Tuning / JDM",
+  "couleur": "Orange / Jägermeister",
+  "prix": "N/A",
+  "notes": "La Porsche 930 est la première génération de 911 Turbo, devenue légendaire grâce à son moteur turbocompressé et sa silhouette caractéristique. Cette version reprend la célèbre livrée orange Jägermeister, emblématique du sport automobile allemand des années 1970 et 1980. Miniature limitée à 799 exemplaires.",
+  "fabricant": "Master Model",
+  "reference_fabricant": "MSR_993_JEG",
+  "photo": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=85/58019/uploads/urunresimleri/buyuk/master-porsche-930-blackbird-jagermeis-e8cdb-.png",
+  "type": "course"
 },
   {
   "marque": "Kimera",
