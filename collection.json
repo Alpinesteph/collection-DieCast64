@@ -53,7 +53,7 @@
   },
     {
     "marque": "Audi",
-    "modele": "R8o",
+    "modele": "R8",
     "annees": "",
     "categorie": "",
     "couleur": "Gris",
@@ -1565,13 +1565,13 @@
   "modele": "49",
   "annees": "1967",
   "categorie": "Formule 1",
-  "type": "course",
   "couleur": "Vert British Racing / Jaune",
   "prix": "??",
   "fabricant": "Hot Wheels",
   "reference_fabricant": "HWC RLC 2020",
   "photo": "https://static.wikia.nocookie.net/hotwheels/images/f/f8/Lotus49.jpg",
   "notes": "Voiture mythique de Jim Clark et Graham Hill, première F1 avec moteur porteur."
+  "type": "course"
 },
 {
   "marque": "Lotus",
