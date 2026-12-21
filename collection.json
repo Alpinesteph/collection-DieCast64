@@ -1351,7 +1351,7 @@
     "photo": "https://www.toms.nl/images/artikelen/.342/342127_1_lg.jpg",
     "type": "course"
   },
-  {
+     {
     "marque": "Audi",
     "modele": "R8 #8",
     "annees": "2000–2005",
@@ -1596,7 +1596,7 @@
   "fabricant": "",
   "reference_fabricant": "",
   "photo": "",
-  "type": "course"
+  "type": "wanted"
 },
 {
   "marque": "Nissan",
@@ -1661,6 +1661,19 @@
   "fabricant": "BBR Models",
   "reference_fabricant": "BBRDIE6421",
   "photo": "https://diecasthunter.de/cdn/shop/files/BBRDIE6421-83_1920x1920_62393e3c-4d9e-4544-98b7-325012173199.jpg?v=1764700424",
+  "type": "course"
+},
+ {
+  "marque": "Porsche",
+  "modele": "911 Turbo (930) Jägermeister #24",
+  "annees": "1975",
+  "categorie": "DTM",
+  "couleur": "Orange / Jägermeister",
+  "prix": "N/A",
+  "notes": "La Porsche 930 est la première génération de 911 Turbo, devenue légendaire grâce à son moteur turbocompressé et sa silhouette caractéristique. Cette version reprend la célèbre livrée orange Jägermeister, emblématique du sport automobile allemand des années 1970 et 1980. Miniature limitée à 799 exemplaires.",
+  "fabricant": "Master Model",
+  "reference_fabricant": "MSR_993_JEG",
+  "photo": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=85/58019/uploads/urunresimleri/buyuk/master-porsche-930-blackbird-jagermeis-e8cdb-.png",
   "type": "course"
 },
   {
@@ -1858,6 +1871,19 @@
   "photo": "",
   "type": "tuning"
 },
+   {
+  "marque": "Kimera",
+  "modele": "EVO37",
+  "annees": "2021–2024",
+  "categorie": "Rally / Restomod",
+  "couleur": "Rouge",
+  "prix": "",
+  "notes": "La Kimera EVO37 réinvente la légendaire Lancia 037 du Groupe B. Construite artisanalement, son statut de restomod exclusif et son lien direct avec l’une des voitures de rallye les plus iconiques de l’histoire en font un modèle culte. ",
+  "fabricant": "Tarmac Works",
+  "reference_fabricant": "TW-KIM-EVO37-RED",
+  "photo": "https://www.einszu64.de/cdn/shop/files/T64G-TL089-RE_a-Photoroom.jpg",
+  "type": "wanted"
+},
   {
   "marque": "Nissan",
   "modele": "Skyline GT-R R34 Advan",
@@ -1869,7 +1895,7 @@
   "fabricant": "Tarmac Works",
   "reference_fabricant": "TW-ADV-R34",
   "photo": "",
-  "type": "tuning"
+  "type": "wanted"
 },
   {
   "marque": "Toyota",
@@ -1884,33 +1910,6 @@
   "photo": "https://a.allegroimg.com/s512/1184c5/baa1ff254e9ba34234dceec13ee0/1-64-POP-RACE-TOYOTA-SUPRA-gt300-Top-Secret-gold-METALOWY-OTWIERANY",
   "type": "tuning"
 },
-  {
-  "marque": "Porsche",
-  "modele": "911 Turbo (930) Jägermeister #24",
-  "annees": "1975",
-  "categorie": "Tuning / JDM",
-  "couleur": "Orange / Jägermeister",
-  "prix": "N/A",
-  "notes": "La Porsche 930 est la première génération de 911 Turbo, devenue légendaire grâce à son moteur turbocompressé et sa silhouette caractéristique. Cette version reprend la célèbre livrée orange Jägermeister, emblématique du sport automobile allemand des années 1970 et 1980. Miniature limitée à 799 exemplaires.",
-  "fabricant": "Master Model",
-  "reference_fabricant": "MSR_993_JEG",
-  "photo": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=85/58019/uploads/urunresimleri/buyuk/master-porsche-930-blackbird-jagermeis-e8cdb-.png",
-  "type": "course"
-},
-  {
-  "marque": "Kimera",
-  "modele": "EVO37",
-  "annees": "2021–2024",
-  "categorie": "Rally / Restomod",
-  "couleur": "Rouge",
-  "prix": "",
-  "notes": "La Kimera EVO37 réinvente la légendaire Lancia 037 du Groupe B. Construite artisanalement, son statut de restomod exclusif et son lien direct avec l’une des voitures de rallye les plus iconiques de l’histoire en font un modèle culte. ",
-  "fabricant": "Tarmac Works",
-  "reference_fabricant": "TW-KIM-EVO37-RED",
-  "photo": "https://www.einszu64.de/cdn/shop/files/T64G-TL089-RE_a-Photoroom.jpg",
-  "type": "wanted"
-},
-  
    {
     "_commentaire": "COPIER CE BLOC POUR AJOUTER UNE NOUVELLE AUTO (JSON valide)",
     "marque": "",
