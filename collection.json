@@ -269,7 +269,7 @@
     "notes": "",
     "fabricant": "Tomica Premium",
     "reference_fabricant": "",
-    "photo": "",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXR8BMcAiUaa8CEsV71mBiAm3IAw6YNf5LVWrVdr1Cxic4kGrpe2ZDTuE&s=10",
     "type": "wanted"
   },
    {
@@ -386,7 +386,7 @@
     "notes": "La CC850 a propulsé Koenigsegg sur la scène mondiale grâce à ses performances extrêmes. Son design futuriste et son innovation technique en font une hypercar emblématique.",
     "fabricant": null,
     "reference_fabricant": null,
-    "photo": "https://www.164cars.com/photos/miscJKL/koenig_012.jpg",
+    "photo": "https://modellautos-dresden.de/media/image/b5/g0/7d/T64G-TL051-WH-Koenigsegg-CC850-weiss-1-jpg_600x600.jpg",
     "type": "mythique"
   },
   {
@@ -399,7 +399,7 @@
     "notes": "La Miura est souvent considérée comme la première supercar moderne grâce à son moteur central V12. Son style révolutionnaire a redéfini l’esthétique des voitures de sport.",
     "fabricant": "Tomica premium",
     "reference_fabricant": null,
-    "photo": "https://www.164cars.com/photos/LAMBO/lambo_016_zps0e4e488e.jpg",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08-C1xJEbJLFPdOLRwFRn4qNGRXlGN9iFHxRbhkQSlw&s=10",
     "type": "mythique"
   },
   {
@@ -1450,9 +1450,9 @@
   "couleur": "",
   "prix": "N/A",
   "notes": " Miki Biasion",
-  "fabricant": "",
+  "fabricant": "Tarmacs Work",
   "reference_fabricant": "",
-  "photo": "https://boutiqueautomoto.com/img/p/4/1/7/1/5/41715.jpg",
+  "photo": "https://cdn11.bigcommerce.com/s-4df9uz5/images/stencil/1280w/products/45220/292618/T64-049-92MCR04-L__47713.1781297075.jpg",
   "type": "course"
 },
 {
@@ -1478,7 +1478,7 @@
   "notes": "Vainqueur du Rallye Monte-Carlo 1983. Pilote : Walter Röhrl. Copilote : Christian Geistdörfer. Livrée Martini Racing. Édition avec Trading Cards. Voiture mythique du Groupe B.",
   "fabricant": "",
   "reference_fabricant": "",
-  "photo": "",
+  "photo": "https://www.1-64specialist.com/cdn/shop/files/TarmacWorks1-64Lancia037RallyRallyMonteCarlo1983Winnerfoto1.webp?v=1747417323",
   "type": "course"
 },
   {
@@ -1492,7 +1492,7 @@
     "fabricant": "Inno64 (annoncé) / conversions artisanales",
     "reference_fabricant": "N/A",
     "photo": "https://www.164hunters.com/wp-content/uploads/2025/12/Tarmac-Works-Tokyo-Auto-Salon-Hong-Kong-2025-Peugeot-205-Turbo-16-Evo.jpg",
-    "type": "course"
+    "type": "wanted"
   },
   {
   "marque": "Citroën",
@@ -1505,7 +1505,7 @@
   "fabricant": "norev",
   "reference_fabricant": "norev",
   "photo": "https://www.164cars.com/photos/CITR/citroen_014_zpsc4e01869.jpg",
-  "type": "course"
+  "type": "wanted"
 },
    {
     "marque": "McLaren",
@@ -1634,7 +1634,7 @@
   "notes": "Sekiya, Krumm",
   "fabricant": "",
   "reference_fabricant": "",
-  "photo": "https://blackicediecast.com/cdn/shop/files/WhatsAppImage2023-10-12at12.57.16AM_2.jpg?v=1697270916",
+  "photo": "https://takaratomyasia.com/media/fb1drpys/tomica_premium_racing_castrol_toms_supra_no36_castrol_097815_1.jpg",
   "type": "course"
 },
   {
@@ -1907,7 +1907,7 @@
   "notes": "La Kimera EVO37 réinvente la légendaire Lancia 037 du Groupe B. Construite artisanalement, son statut de restomod exclusif et son lien direct avec l’une des voitures de rallye les plus iconiques de l’histoire en font un modèle culte. ",
   "fabricant": "Tarmac Works",
   "reference_fabricant": "TW-KIM-EVO37-RED",
-  "photo": "https://www.164hunters.com/wp-content/uploads/2026/05/Tarmac-Works-Kimera-EVO37-Red-001.webp",
+  "photo": "https://www.einszu64.de/cdn/shop/files/T64G-TL089-RE_a-Photoroom.jpg",
   "type": "wanted"
 },
   
