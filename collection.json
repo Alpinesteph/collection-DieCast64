@@ -5,7 +5,7 @@
     "annees": "1967",
     "categorie": "Supercar / Classique",
     "couleur": "Rouge",
-    "prix": "22.71€",
+    "prix": "22.71",
     "notes": "La 33 Stradale est directement issue de la compétition (Tipo 33). Produite en très petite série, elle incarne l’âge d’or du design italien et l’esprit course d’Alfa Romeo.",
     "fabricant": "Laudoracing",
     "reference_fabricant": "Minilaudo MLCP0001",
@@ -1086,8 +1086,8 @@
     "couleur": "Argent",
     "prix": "",
     "notes": "Développée initialement dans l'esprit du Groupe B, la Porsche 959 associe transmission intégrale pilotée, turbos séquentiels et aérodynamique avancée. Porsche a poursuivi son développement malgré l'évolution des règlements, créant l'une des voitures les plus sophistiquées des années 1980.",
-    "fabricant": "Hot Wheels",
-    "reference_fabricant": "",
+    "fabricant": "",
+    "reference_fabricant": "Tarmac Works / IXO	T64G-068-WH",
     "photo": "",
     "type": "wanted"
   },
@@ -1100,7 +1100,7 @@
     "prix": "",
     "notes": "Issue d'un programme de moteur V10 de compétition abandonné, la Porsche Carrera GT transpose une technologie de course dans une supercar de route. Son V10 atmosphérique de 612 ch, sa monocoque carbone et sa boîte manuelle à six rapports en font l'une des Porsche les plus radicales et authentiques jamais produites.",
     "fabricant": "",
-    "reference_fabricant": "",
+    "reference_fabricant": "Mini GT	#1236",
     "photo": "",
     "type": "wanted"
   },
